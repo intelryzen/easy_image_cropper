@@ -2,8 +2,8 @@ import 'dart:io';
 import 'dart:async';
 
 import 'package:easy_image_cropper/easy_image_cropper.dart';
-import 'package:flutter/material.dart';
 import 'package:image_picker/image_picker.dart';
+import 'package:material_ui/material_ui.dart';
 
 enum SheetType { gallery, camera }
 
