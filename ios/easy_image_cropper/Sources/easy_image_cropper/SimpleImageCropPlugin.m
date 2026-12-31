@@ -1,4 +1,4 @@
-#import "SimpleImageCropPlugin.h"
+#import "./include/easy_image_cropper/SimpleImageCropPlugin.h"
 
 #import <Photos/Photos.h>
 #import <MobileCoreServices/MobileCoreServices.h>
@@ -232,7 +232,7 @@
 }
 
 - (bool)saveImage:(CGImageRef)image url:(NSURL*)url {
-    CGImageDestinationRef destination = CGImageDestinationCreateWithURL((CFURLRef) url, kUTTypeJPEG, 1, NULL);
+    CGImageDestinationRef destination = CGImageDestinationCreateWithURL((CFURLRef) url, (__bridge CFStringRef)@"public.jpeg", 1, NULL);
     CGImageDestinationAddImage(destination, image, NULL);
     
     bool finilized = CGImageDestinationFinalize(destination);
